@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MANUL.COM — мир манулов</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f0e5;color:#28372b;font:17px/1.6 system-ui,sans-serif}header{background:#24382c;color:#fff;position:sticky;top:0;z-index:5;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}b.logo{color:#ffdc94;font-size:24px;letter-spacing:2px}nav{display:flex;gap:8px;flex-wrap:wrap}button,a{cursor:pointer}nav a,.cta,button{border:0;border-radius:24px;padding:9px 16px;background:#40563f;color:white;text-decoration:none;font:inherit}nav a:hover,button:hover,.cta:hover{background:#647b50} .hero{min-height:65vh;display:grid;place-content:center;text-align:center;padding:30px 16px;color:white;background-color:#354832;background-size:cover;background-position:center;text-shadow:0 2px 8px #000}.hero h1{font-size:clamp(54px,12vw,120px);line-height:1;margin:0;letter-spacing:5px}.hero p{font-size:clamp(20px,4vw,32px)}.cta{background:#f4ce86;color:#253526;text-shadow:none;justify-self:center}main{max-width:1100px;margin:auto;padding:20px}section{margin:35px 0;scroll-margin-top:125px}h2{font-size:32px;line-height:1.2}h3{margin:0 0 8px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card,figure{background:#fffdf6;border:1px solid #d9d2c1;border-radius:18px;padding:18px;margin:0}.gallery figure{padding:8px}.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px;cursor:zoom-in}figcaption{font-size:14px;padding:6px}a{color:#3e613b}#viewer{position:fixed;inset:0;background:#000e;z-index:10;display:none;align-items:center;justify-content:center;flex-direction:column;color:white}#viewer img{max-width:95%;max-height:78vh;object-fit:contain}#viewer button{position:absolute;right:12px;top:12px;font-size:24px}#viewer a{color:white}footer{background:#24382c;color:white;text-align:center;padding:20px}.answer{display:block;width:100%;text-align:left;margin:8px 0;background:#e3e9d5;color:#253526}.answer:disabled{opacity:.8} @media(max-width:600px){header{justify-content:center}nav a{font-size:13px;padding:6px 10px}.gallery{grid-template-columns:repeat(2,1fr);gap:8px}.gallery img{height:150px}section{scroll-margin-top:150px}}
+</style></head><body>
+<header><b class="logo">🐾 MANUL.COM</b><nav><a href="#home">Главная</a><a href="#about">О мануле</a><a href="#life">Жизнь</a><a href="#photos">Фото</a><a href="#quiz">Викторина</a></nav></header>
+<div class="hero" id="home"><h1>МАНУЛ</h1><p>Дикий кот с большим характером</p><a class="cta" href="#about">Узнать о мануле</a></div>
+<main><section id="about"><h2>Кто такой манул?</h2><p>Манул, или кот Палласа (Otocolobus manul), — небольшой дикий кот Центральной Азии. Его густая шерсть, низко посаженные уши и широкая морда помогают ему выживать в суровом климате.</p>
+<div class="grid"><article class="card"><h3>2–5 кг</h3>Масса</article><article class="card"><h3>46–65 см</h3>Длина тела</article><article class="card"><h3>21–31 см</h3>Длина хвоста</article><article class="card"><h3>8–10 лет</h3>Продолжительность жизни</article></div></section>
+<section id="life"><h2>Жизнь манула</h2><div class="grid">
+<article class="card"><h3>🏔 Обитание</h3>Каменистые степи, горные склоны и полупустыни Азии, в том числе России, Монголии и Китая.</article>
+<article class="card"><h3>🐭 Питание</h3>Пищухи, полёвки, другие мелкие грызуны, птицы и ящерицы.</article>
+<article class="card"><h3>🌙 Поведение</h3>Обычно живёт один, активен в сумерках. Прячется в расщелинах и чужих норах.</article>
+<article class="card"><h3>❄️ Шерсть</h3>Густой мех защищает от холода, а окраска помогает сливаться с камнями.</article>
+<article class="card"><h3>🐾 Котята</h3>Обычно в помёте 2–6 котят. Мать заботится о них и обучает охоте.</article>
+<article class="card"><h3>🌿 Охрана</h3>Манулу угрожают потеря мест обитания и отравление через добычу.</article></div></section>
+<section id="photos"><h2>Фотогалерея</h2><p>Нажми на фото, чтобы увеличить. Для загрузки фотографий нужен интернет.</p><div class="grid gallery" id="gallery"></div></section>
+<section><h2>Интересный факт</h2><div class="card"><p id="fact"></p><button id="nextFact">Следующий факт</button></div></section>
+<section id="quiz"><h2>Викторина</h2><div class="card" id="quizContent"></div></section>
+<section><h2>Источники</h2><p><a href="https://pallascats.org/species-information/">Pallas's Cat International</a> · <a href="https://www.catsg.org/living-species-pallasscat">IUCN Cat Specialist Group</a> · <a href="https://nationalzoo.si.edu/animals/pallas-cat">Smithsonian</a></p><p>Фотографии: Wikimedia Commons. Авторство и лицензия каждой фотографии — по ссылке под ней.</p></section></main>
+<div id="viewer" role="dialog" aria-label="Просмотр фото"><button id="close">×</button><img id="large" alt="Манул"><a id="credit" target="_blank" rel="noopener">Автор и лицензия</a></div>
+<footer><b>MANUL.COM</b><br>Энциклопедия манулов</footer>
+<script>
+const photos=[
+["Manul (Otocolobus manul).jpg","Манул в Таллинском зоопарке — Lysette Kadakas"],
+["Pallas Cat Kitten.jpg","Котёнок манула — Ltshears"],
+["Pallas Cat (Otocolobus manul) (CWPG).jpg","Портрет манула — Vauxford"],
+["Otocolobus manul -Zurich Zoo-8a (cropped).jpg","Манул в Цюрихском зоопарке — Winkelbohrer"],
+["Otocolobus manul Figa hiding Nogeyama Zoo 01.jpg","Фига в зоопарке Ногэяма — KQuhen"],
+["Pallas's cat (Otocolobus manul) in Zooparc de Trégomeur, 2025.jpg","Манул в Трегомёре — Animalculum"]];
+const file=(n,w)=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(n.replaceAll(" ","_"))+"?width="+w;
+const source=n=>"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(n.replaceAll(" ","_"));
+const $=id=>document.getElementById(id);
+const cover=new Image();cover.onload=()=>{$("home").style.backgroundImage='linear-gradient(#0003,#0008),url("'+cover.src+'")'};cover.src=file(photos[0][0],1280);
+function closePhoto(){$("viewer").style.display="none";document.body.style.overflow=""}
+$("close").onclick=closePhoto;
+$("viewer").onclick=e=>{if(e.target===$("viewer"))closePhoto()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closePhoto()});
+photos.forEach(([n,t])=>{
+const f=document.createElement("figure"),im=document.createElement("img"),cap=document.createElement("figcaption"),a=document.createElement("a");
+im.src=file(n,640);im.alt=t;im.loading="lazy";im.onclick=()=>{$("large").src=file(n,1280);$("credit").href=source(n);$("viewer").style.display="flex";document.body.style.overflow="hidden"};
+a.href=source(n);a.target="_blank";a.rel="noopener";a.textContent=t+" · лицензия";cap.append(a);f.append(im,cap);$("gallery").append(f);
+});
+const facts=["У манула круглые зрачки.","Манул может прикрывать лапы хвостом.","Его уши расположены низко по бокам головы.","Манул использует норы других животных как укрытия.","Название кот Палласа связано с натуралистом Петром Палласом.","Манул — одиночный дикий кот."];
+let fi=0;function fact(){$("fact").textContent=facts[fi++%facts.length]}$("nextFact").onclick=fact;fact();
+const qs=[["Как ещё называют манула?",["Кот Палласа","Рысь","Барс"],0],["Чем питается манул?",["Травой","Мелкими животными","Только рыбой"],1],["Где живёт манул?",["В Антарктиде","В океане","В степях Азии"],2],["Какие у него зрачки?",["Круглые","Квадратные","Звёздочкой"],0],["Зачем манулу густая шерсть?",["Для полёта","Для защиты от холода","Для плавания"],1]];
+let qi=0,score=0;
+function show(){const box=$("quizContent");box.replaceChildren();if(qi===qs.length){box.textContent="Результат: "+score+" из "+qs.length;const b=document.createElement("button");b.textContent="Заново";b.onclick=()=>{qi=0;score=0;show()};box.append(b);return}
+const [q,answers,correct]=qs[qi];const h=document.createElement("h3");h.textContent=(qi+1)+". "+q;box.append(h);
+answers.forEach((a,i)=>{const b=document.createElement("button");b.className="answer";b.textContent=a;b.onclick=()=>{box.querySelectorAll("button").forEach(x=>x.disabled=true);box.querySelectorAll("button")[correct].style.background="#a8df9b";if(i===correct)score++;else b.style.background="#efb0a6";const next=document.createElement("button");next.textContent="Дальше";next.onclick=()=>{qi++;show()};box.append(next)};box.append(b)})}
+show();
+</script></body></html>
